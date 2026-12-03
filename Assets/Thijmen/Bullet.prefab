@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 7335848686068696161}
   - component: {fileID: 7723284356619354199}
   - component: {fileID: 5451178621954848778}
+  - component: {fileID: -8831222444271973146}
   m_Layer: 0
   m_Name: Bullet
   m_TagString: bullet
@@ -181,3 +182,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::bollet
   bulletspeed: 12
+--- !u!114 &-8831222444271973146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8123374326342207664}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0860177a3c3fb9f46938e120c011b855, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::veggieShooter
